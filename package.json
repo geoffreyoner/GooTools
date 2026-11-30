@@ -1,0 +1,36 @@
+{
+  "name": "gootools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GooTools — fast, private, 100% client-side web & developer utilities by Goomys",
+  "scripts": {
+    "dev": "node ./node_modules/next/dist/bin/next dev --webpack",
+    "build": "node ./node_modules/next/dist/bin/next build --webpack",
+    "start": "node ./node_modules/next/dist/bin/next start",
+    "lint": "node ./node_modules/eslint/bin/eslint.js .",
+    "typecheck": "node ./node_modules/typescript/bin/tsc --noEmit"
+  },
+  "dependencies": {
+    "diff": "9.0.0",
+    "dompurify": "3.5.0",
+    "jszip": "3.10.2",
+    "lucide-react": "1.84.0",
+    "marked": "18.3.0",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "spark-md5": "3.0.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/spark-md5": "3.0.5",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "postcss": "8.5.34",
+    "tailwindcss": "4.3.5",
+    "typescript": "^5"
+  }
+}
