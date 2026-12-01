@@ -1,0 +1,42 @@
+name: Feature request
+description: Suggest a new tool, option or improvement.
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        GooTools only accepts features that work fully in the browser, without a backend.
+        Please check the README roadmap before proposing a Phase 2 or 3 tool.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      placeholder: I often need to ... and currently have to ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: How should it work? Include inputs, outputs and any options.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      placeholder: Other tools, browser features or workarounds.
+
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Constraints
+      options:
+        - label: This can run entirely in the browser with no backend or uploads.
+          required: true
+        - label: I searched existing issues and this is not a duplicate.
+          required: true

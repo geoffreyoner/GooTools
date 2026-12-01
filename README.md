@@ -1,8 +1,15 @@
 # GooTools
 
+[![CI](https://github.com/geoffreyoner/GooTools/actions/workflows/ci.yml/badge.svg)](https://github.com/geoffreyoner/GooTools/actions/workflows/ci.yml)
+[![Live site](https://img.shields.io/badge/live-gootools.vercel.app-000?logo=vercel&logoColor=white)](https://gootools.vercel.app)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
 **Fast, private, 100% client-side web & developer utilities — by [Goomys](https://github.com/geoffreyoner).**
 
 GooTools is a Next.js catalog of everyday developer tools that run entirely in the browser. There is no backend, no upload endpoint and no analytics. Text, tokens, images and files are processed with Web APIs on the user's device.
+
+- **Live site:** <https://gootools.vercel.app>
 
 ## Features
 
@@ -44,6 +51,8 @@ GooTools is a Next.js catalog of everyday developer tools that run entirely in t
 
 ## Getting started
 
+Requires **Node.js 20.9 or newer** and npm.
+
 ```bash
 npm install
 npm run dev
@@ -65,13 +74,13 @@ Open <http://localhost:3000>.
 
 ### Environment
 
-Copy `.env.example` to `.env.local` if you deploy to a custom domain:
+Copy `.env.example` to `.env.local` for local development, or set the variable in your hosting dashboard:
 
 ```bash
 NEXT_PUBLIC_SITE_URL=https://your-domain.example
 ```
 
-The value is used for `metadataBase`, Open Graph URLs, `sitemap.xml` and `robots.txt`. It defaults to `https://gootools.dev`.
+The value is used for `metadataBase`, canonical URLs, Open Graph URLs, `sitemap.xml` and `robots.txt`. It defaults to `https://gootools.dev`.
 
 ## Project structure
 
@@ -92,6 +101,7 @@ lib/
   base64.ts, hash.ts, id.ts, text-case.ts, random.ts, utils.ts
 tools/
   One client component per MVP tool
+log/                      Local audit/build notes (git-ignored)
 ```
 
 ## Privacy
@@ -112,6 +122,28 @@ npm run start
 ```
 
 Set `NEXT_PUBLIC_SITE_URL` in the host environment for correct canonical and sitemap URLs.
+
+## Known limitations
+
+- Image compression and file hashing run on the main thread; very large files can briefly block the UI or exceed browser memory.
+- File hashing reads the whole file into memory (no streaming yet).
+- PDF export opens the browser print dialog instead of generating a PDF file.
+- There is no automated test suite yet; CI verifies lint, type checking and the production build.
+
+## Contributing
+
+Bug reports, feature ideas and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) for setup, conventions and the pull request checklist.
+
+- All tools must keep working **without a backend**.
+- Do not add tracking, analytics or third-party scripts that receive user input.
+
+## Security
+
+GooTools processes everything locally, so the main risks are in the client code and the build pipeline. Please report vulnerabilities privately — see [SECURITY.md](SECURITY.md).
+
+## License
+
+Released under the [MIT License](LICENSE).
 
 ## Roadmap
 

@@ -1,0 +1,70 @@
+name: Bug report
+description: Report something that is broken or behaves unexpectedly.
+title: "bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please do not include secrets, tokens or private data.
+        For security vulnerabilities, use the private process in SECURITY.md instead.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear description of the bug.
+      placeholder: The JSON formatter shows an error for valid JSON.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Exact steps, including the input that triggers the bug.
+      placeholder: |
+        1. Open /tools/json-formatter
+        2. Paste ...
+        3. Click ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+      placeholder: The JSON should be formatted without errors.
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and device
+      description: Browser, version and operating system.
+      placeholder: Firefox 133 on Android 14
+    validations:
+      required: true
+
+  - type: input
+    id: tool
+    attributes:
+      label: Affected tool or page
+      placeholder: /tools/hash-generator
+
+  - type: textarea
+    id: extras
+    attributes:
+      label: Screenshots or console output
+      description: Drag images here, or paste relevant console errors.
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and this is not a duplicate.
+          required: true
+        - label: This is not a security vulnerability (those go through SECURITY.md).
+          required: true

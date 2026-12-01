@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/geoffreyoner/GooTools/security/advisories/new
+    about: Please report vulnerabilities privately, not as a public issue.
+  - name: Read the documentation
+    url: https://github.com/geoffreyoner/GooTools#readme
+    about: Setup, scripts, project structure and known limitations.
+  - name: Try the live site
+    url: https://gootools.vercel.app
+    about: Check whether the problem also happens on the current deployment.

@@ -3,6 +3,30 @@
   "version": "1.0.0",
   "private": true,
   "description": "GooTools — fast, private, 100% client-side web & developer utilities by Goomys",
+  "author": "Goomys (https://github.com/geoffreyoner)",
+  "license": "MIT",
+  "homepage": "https://gootools.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/geoffreyoner/GooTools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/geoffreyoner/GooTools/issues"
+  },
+  "keywords": [
+    "developer-tools",
+    "privacy",
+    "client-side",
+    "nextjs",
+    "json-formatter",
+    "jwt",
+    "base64",
+    "hash",
+    "image-compression"
+  ],
+  "engines": {
+    "node": ">=20.9"
+  },
   "scripts": {
     "dev": "node ./node_modules/next/dist/bin/next dev --webpack",
     "build": "node ./node_modules/next/dist/bin/next build --webpack",
