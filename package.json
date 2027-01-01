@@ -36,11 +36,11 @@
   },
   "dependencies": {
     "diff": "9.0.0",
-    "dompurify": "3.5.0",
+    "dompurify": "3.5.2",
     "jszip": "3.10.2",
-    "lucide-react": "1.84.0",
-    "marked": "18.3.0",
-    "next": "16.4.6",
+    "lucide-react": "1.96.0",
+    "marked": "18.4.5",
+    "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "spark-md5": "3.0.2"
@@ -52,8 +52,8 @@
     "@types/react-dom": "^19",
     "@types/spark-md5": "3.0.5",
     "eslint": "^9",
-    "eslint-config-next": "16.4.6",
-    "postcss": "8.5.34",
+    "eslint-config-next": "16.5.3",
+    "postcss": "8.5.35",
     "tailwindcss": "4.3.5",
     "typescript": "^5"
   }
